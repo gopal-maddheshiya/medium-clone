@@ -44,5 +44,3 @@ This project recreates a simple Medium-like reading and writing experience with 
 - The interactive behavior is powered by `app.js`.
 - Styling is defined in `style.css`.
 - `write.html` stores published stories in LocalStorage.
-
-Enjoy exploring the Medium-style clone!
